@@ -47,3 +47,9 @@ DATABASE_URL="postgresql://postgres.kwkjauwkoplxiioaqdwd:codeApiSeth%2301@aws-0-
 DIRECT_URL = "postgresql://postgres.kwkjauwkoplxiioaqdwd:codeApiSeth%2301@aws-0-sa-east-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
 ```
 *AVISO*: após aplicar os comandos no .env, digite o comando do **prisma generate** novamente para ter certeza que ele vai carregar as variáveis.
+
+### Rodar o projeto
+Por fim, rode a aplicação usando o comando abaixo:
+```
+npm run dev
+```
