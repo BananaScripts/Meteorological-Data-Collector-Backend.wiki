@@ -26,8 +26,57 @@ de forma aplicada ficaria:
 ```
 git checkout development
 ```
-### Rodar o projeto
-Por fim, rode a aplicação usando o comando abaixo:
+## Rodar o projeto
+
+
+Para rodar todos os serviços do Backend, insira o seguinte comando no terminal:
 ```
 npm run dev
+```
+
+#### Caso busque rodar um serviço especifico, siga os passos abaixo:
+
+Defina um dos serviços que deseja rodar:
+
+- Database: (Gera o cliente do Prisma, baseado no schema presente no submodulo do prisma)
+- Collector: (Incia o seviço que pode receber dados das estações)
+- Keeper: (Inicia o serviço de tratamento dos dados presentes no MongoDB)
+- Controller: (Inicia o serviço que possui os Cruds de estações, parametros, usúarios e alarmes)
+- Simulator: (Incia o envio de dados das estações simulados ao sistema)
+
+>[!WARNING]
+>*Para inciar o Controller, primeiro é necessário iniciar o Database  ||  Para inciar o Simulator, primeiro é necessário iniciar o Collector.*
+
+<hr>
+
+#### Tendo definido o serviço, digite o comando referente ao serviço
+
+Serviço Database:
+
+```
+npm run dev:Database
+```
+
+Serviço Collector:
+
+```
+npm run dev:Collector
+```
+
+Serviço Controller:
+
+```
+npm run dev:Controller
+```
+
+Serviço Keeper:
+
+```
+npm run dev:Keeper
+```
+
+Serviço Simulator:
+
+```
+npm run dev:Simulator
 ```
