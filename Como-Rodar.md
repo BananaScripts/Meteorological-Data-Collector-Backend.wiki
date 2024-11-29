@@ -80,3 +80,17 @@ Serviço Simulator:
 ```
 npm run dev:Simulator
 ```
+
+## Variáveis de ambiente
+Para o sistema de login funcionar corretamente:
+
+```
+JWT_PASS=secret
+```
+
+Para o banco de dados remoto funcionar normalmente, é necessário adicionar os URL's de conexão:
+
+```
+DATABASE_URL=""
+DIRECT_URL=""
+```
